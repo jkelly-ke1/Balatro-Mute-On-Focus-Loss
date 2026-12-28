@@ -14,6 +14,8 @@ Support bunch of languages, such as: English, German, French, Russian, Simplifie
 4. Launch Balatro.
 5. Find the mod in the Mods menu.
 
+OR: Download it from [Thunderstore](https://thunderstore.io/c/balatro/p/vlrm_team/MuteOnFocusLoss)
+
 ## Compatibility
 Was designed for Steamodded in mind, so compatibility with other audio mods is not garanteed (but should be fine), but you always can open new Issue ticket!
 
